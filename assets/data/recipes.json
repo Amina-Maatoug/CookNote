@@ -1,0 +1,461 @@
+[
+  {
+    "id": "r-001",
+    "title": "Pâtes au thon",
+    "category": "plat",
+    "difficulty": "facile",
+    "durationMin": 20,
+    "servings": 2,
+    "image": "pates-thon.jpg",
+    "ingredients": [
+      { "name": "Pâtes", "quantity": 200, "unit": "g" },
+      { "name": "Thon au naturel", "quantity": 1, "unit": "boîte" },
+      { "name": "Tomates pelées", "quantity": 200, "unit": "g" },
+      { "name": "Oignon", "quantity": 1, "unit": "pièce" },
+      { "name": "Huile d'olive", "quantity": 1, "unit": "c. à soupe" }
+    ],
+    "steps": [
+      "Faire cuire les pâtes dans une grande casserole d'eau salée.",
+      "Faire revenir l'oignon émincé dans l'huile.",
+      "Ajouter les tomates et le thon égoutté, laisser mijoter 8 minutes.",
+      "Égoutter les pâtes, les mélanger à la sauce et servir."
+    ]
+  },
+  {
+    "id": "r-002",
+    "title": "Omelette aux légumes",
+    "category": "plat",
+    "difficulty": "facile",
+    "durationMin": 15,
+    "servings": 1,
+    "image": "omelette-legumes.jpg",
+    "ingredients": [
+      { "name": "Œufs", "quantity": 3, "unit": "pièce" },
+      { "name": "Poivron", "quantity": 0.5, "unit": "pièce" },
+      { "name": "Courgette", "quantity": 0.5, "unit": "pièce" },
+      { "name": "Huile", "quantity": 1, "unit": "c. à soupe" }
+    ],
+    "steps": [
+      "Couper les légumes en petits dés et les faire revenir.",
+      "Battre les œufs avec une pincée de sel.",
+      "Verser les œufs sur les légumes et cuire à feu doux.",
+      "Plier l'omelette et servir aussitôt."
+    ]
+  },
+  {
+    "id": "r-003",
+    "title": "Riz sauté au poulet",
+    "category": "plat",
+    "difficulty": "moyen",
+    "durationMin": 30,
+    "servings": 2,
+    "image": "riz-poulet.jpg",
+    "ingredients": [
+      { "name": "Riz cuit", "quantity": 300, "unit": "g" },
+      { "name": "Blanc de poulet", "quantity": 200, "unit": "g" },
+      { "name": "Sauce soja", "quantity": 2, "unit": "c. à soupe" },
+      { "name": "Carotte", "quantity": 1, "unit": "pièce" },
+      { "name": "Ail", "quantity": 1, "unit": "gousse" }
+    ],
+    "steps": [
+      "Couper le poulet en dés et le faire dorer.",
+      "Ajouter la carotte râpée et l'ail.",
+      "Incorporer le riz froid et la sauce soja.",
+      "Sauter 5 minutes à feu vif."
+    ]
+  },
+  {
+    "id": "r-004",
+    "title": "Soupe de lentilles",
+    "category": "plat",
+    "difficulty": "facile",
+    "durationMin": 40,
+    "servings": 4,
+    "image": "soupe-lentilles.jpg",
+    "ingredients": [
+      { "name": "Lentilles corail", "quantity": 250, "unit": "g" },
+      { "name": "Carotte", "quantity": 2, "unit": "pièce" },
+      { "name": "Oignon", "quantity": 1, "unit": "pièce" },
+      { "name": "Bouillon de légumes", "quantity": 1, "unit": "L" },
+      { "name": "Cumin", "quantity": 1, "unit": "c. à café" }
+    ],
+    "steps": [
+      "Faire revenir l'oignon et les carottes.",
+      "Ajouter les lentilles, le cumin et le bouillon.",
+      "Laisser cuire 25 minutes.",
+      "Mixer ou laisser entier selon le goût."
+    ]
+  },
+  {
+    "id": "r-005",
+    "title": "Gratin de pâtes",
+    "category": "plat",
+    "difficulty": "moyen",
+    "durationMin": 45,
+    "servings": 4,
+    "image": "gratin-pates.jpg",
+    "ingredients": [
+      { "name": "Pâtes", "quantity": 400, "unit": "g" },
+      { "name": "Lait", "quantity": 500, "unit": "ml" },
+      { "name": "Fromage râpé", "quantity": 150, "unit": "g" },
+      { "name": "Beurre", "quantity": 20, "unit": "g" },
+      { "name": "Farine", "quantity": 20, "unit": "g" }
+    ],
+    "steps": [
+      "Cuire les pâtes al dente.",
+      "Préparer une béchamel avec le beurre, la farine et le lait.",
+      "Mélanger les pâtes, la sauce et la moitié du fromage.",
+      "Recouvrir du reste de fromage et gratiner 15 minutes."
+    ]
+  },
+  {
+    "id": "r-006",
+    "title": "Poêlée de pois chiches",
+    "category": "plat",
+    "difficulty": "facile",
+    "durationMin": 25,
+    "servings": 2,
+    "image": "pois-chiches.jpg",
+    "ingredients": [
+      { "name": "Pois chiches", "quantity": 400, "unit": "g" },
+      { "name": "Épinards", "quantity": 150, "unit": "g" },
+      { "name": "Tomates concassées", "quantity": 200, "unit": "g" },
+      { "name": "Ail", "quantity": 2, "unit": "gousse" },
+      { "name": "Paprika", "quantity": 1, "unit": "c. à café" }
+    ],
+    "steps": [
+      "Égoutter et rincer les pois chiches.",
+      "Faire revenir l'ail et le paprika.",
+      "Ajouter les pois chiches et les tomates, mijoter 10 minutes.",
+      "Ajouter les épinards juste avant de servir."
+    ]
+  },
+  {
+    "id": "r-007",
+    "title": "Salade de tomates",
+    "category": "entree",
+    "difficulty": "facile",
+    "durationMin": 10,
+    "servings": 2,
+    "image": "salade-tomates.jpg",
+    "ingredients": [
+      { "name": "Tomates", "quantity": 3, "unit": "pièce" },
+      { "name": "Oignon rouge", "quantity": 0.5, "unit": "pièce" },
+      { "name": "Huile d'olive", "quantity": 1, "unit": "c. à soupe" },
+      { "name": "Vinaigre", "quantity": 1, "unit": "c. à café" }
+    ],
+    "steps": [
+      "Couper les tomates en quartiers.",
+      "Émincer l'oignon.",
+      "Assaisonner avec l'huile, le vinaigre et le sel.",
+      "Laisser reposer 5 minutes avant de servir."
+    ]
+  },
+  {
+    "id": "r-008",
+    "title": "Soupe miso express",
+    "category": "entree",
+    "difficulty": "facile",
+    "durationMin": 15,
+    "servings": 2,
+    "image": "soupe-miso.jpg",
+    "ingredients": [
+      { "name": "Pâte miso", "quantity": 2, "unit": "c. à soupe" },
+      { "name": "Tofu", "quantity": 100, "unit": "g" },
+      { "name": "Eau", "quantity": 600, "unit": "ml" },
+      { "name": "Oignon vert", "quantity": 1, "unit": "pièce" }
+    ],
+    "steps": [
+      "Chauffer l'eau sans la faire bouillir.",
+      "Délayer la pâte miso dans un peu d'eau chaude.",
+      "Ajouter le tofu en dés.",
+      "Parsemer d'oignon vert ciselé."
+    ]
+  },
+  {
+    "id": "r-009",
+    "title": "Carottes râpées",
+    "category": "entree",
+    "difficulty": "facile",
+    "durationMin": 10,
+    "servings": 2,
+    "image": "carottes-rapees.jpg",
+    "ingredients": [
+      { "name": "Carottes", "quantity": 3, "unit": "pièce" },
+      { "name": "Citron", "quantity": 0.5, "unit": "pièce" },
+      { "name": "Huile", "quantity": 1, "unit": "c. à soupe" },
+      { "name": "Persil", "quantity": 1, "unit": "c. à soupe" }
+    ],
+    "steps": [
+      "Râper les carottes.",
+      "Presser le citron.",
+      "Mélanger avec l'huile et le persil.",
+      "Servir frais."
+    ]
+  },
+  {
+    "id": "r-010",
+    "title": "Bruschetta tomate",
+    "category": "entree",
+    "difficulty": "facile",
+    "durationMin": 15,
+    "servings": 2,
+    "image": "bruschetta.jpg",
+    "ingredients": [
+      { "name": "Pain", "quantity": 4, "unit": "tranche" },
+      { "name": "Tomate", "quantity": 2, "unit": "pièce" },
+      { "name": "Ail", "quantity": 1, "unit": "gousse" },
+      { "name": "Huile d'olive", "quantity": 1, "unit": "c. à soupe" }
+    ],
+    "steps": [
+      "Faire griller le pain.",
+      "Frotter une gousse d'ail sur les tranches.",
+      "Couper la tomate en petits dés et l'assaisonner.",
+      "Répartir sur le pain et arroser d'huile."
+    ]
+  },
+  {
+    "id": "r-011",
+    "title": "Yaourt au miel",
+    "category": "dessert",
+    "difficulty": "facile",
+    "durationMin": 5,
+    "servings": 1,
+    "image": "yaourt-miel.jpg",
+    "ingredients": [
+      { "name": "Yaourt nature", "quantity": 1, "unit": "pot" },
+      { "name": "Miel", "quantity": 1, "unit": "c. à café" },
+      { "name": "Noix", "quantity": 15, "unit": "g" }
+    ],
+    "steps": [
+      "Verser le yaourt dans un bol.",
+      "Ajouter le miel.",
+      "Concasser les noix et les parsemer."
+    ]
+  },
+  {
+    "id": "r-012",
+    "title": "Banane poêlée",
+    "category": "dessert",
+    "difficulty": "facile",
+    "durationMin": 10,
+    "servings": 2,
+    "image": "banane-poelee.jpg",
+    "ingredients": [
+      { "name": "Banane", "quantity": 2, "unit": "pièce" },
+      { "name": "Beurre", "quantity": 10, "unit": "g" },
+      { "name": "Sucre", "quantity": 1, "unit": "c. à café" }
+    ],
+    "steps": [
+      "Couper les bananes en deux dans la longueur.",
+      "Les faire dorer dans le beurre.",
+      "Saupoudrer de sucre et caraméliser 2 minutes."
+    ]
+  },
+  {
+    "id": "r-013",
+    "title": "Riz au lait",
+    "category": "dessert",
+    "difficulty": "moyen",
+    "durationMin": 35,
+    "servings": 4,
+    "image": "riz-au-lait.jpg",
+    "ingredients": [
+      { "name": "Riz rond", "quantity": 120, "unit": "g" },
+      { "name": "Lait", "quantity": 750, "unit": "ml" },
+      { "name": "Sucre", "quantity": 60, "unit": "g" },
+      { "name": "Vanille", "quantity": 1, "unit": "c. à café" }
+    ],
+    "steps": [
+      "Rincer le riz.",
+      "Le cuire dans le lait à feu doux en remuant souvent.",
+      "Ajouter le sucre et la vanille après 20 minutes.",
+      "Laisser épaissir encore 10 minutes."
+    ]
+  },
+  {
+    "id": "r-014",
+    "title": "Pomme au four",
+    "category": "dessert",
+    "difficulty": "facile",
+    "durationMin": 25,
+    "servings": 2,
+    "image": "pomme-four.jpg",
+    "ingredients": [
+      { "name": "Pomme", "quantity": 2, "unit": "pièce" },
+      { "name": "Sucre", "quantity": 2, "unit": "c. à café" },
+      { "name": "Cannelle", "quantity": 0.5, "unit": "c. à café" },
+      { "name": "Beurre", "quantity": 10, "unit": "g" }
+    ],
+    "steps": [
+      "Évider le centre des pommes.",
+      "Les garnir de sucre, de cannelle et d'un peu de beurre.",
+      "Enfourner 20 minutes à 180 °C.",
+      "Servir tiède."
+    ]
+  },
+  {
+    "id": "r-015",
+    "title": "Tartine avocat",
+    "category": "encas",
+    "difficulty": "facile",
+    "durationMin": 8,
+    "servings": 1,
+    "image": "tartine-avocat.jpg",
+    "ingredients": [
+      { "name": "Pain", "quantity": 2, "unit": "tranche" },
+      { "name": "Avocat", "quantity": 0.5, "unit": "pièce" },
+      { "name": "Citron", "quantity": 0.25, "unit": "pièce" },
+      { "name": "Sel", "quantity": 1, "unit": "pincée" }
+    ],
+    "steps": [
+      "Griller le pain.",
+      "Écraser l'avocat avec le citron et le sel.",
+      "Tartiner et servir."
+    ]
+  },
+  {
+    "id": "r-016",
+    "title": "Houmous maison",
+    "category": "encas",
+    "difficulty": "moyen",
+    "durationMin": 15,
+    "servings": 4,
+    "image": "houmous.jpg",
+    "ingredients": [
+      { "name": "Pois chiches", "quantity": 400, "unit": "g" },
+      { "name": "Tahini", "quantity": 2, "unit": "c. à soupe" },
+      { "name": "Citron", "quantity": 1, "unit": "pièce" },
+      { "name": "Ail", "quantity": 1, "unit": "gousse" },
+      { "name": "Huile d'olive", "quantity": 2, "unit": "c. à soupe" }
+    ],
+    "steps": [
+      "Égoutter les pois chiches.",
+      "Mixer avec le tahini, le citron, l'ail et l'huile.",
+      "Ajouter un peu d'eau si la texture est trop épaisse.",
+      "Goûter et rectifier le sel."
+    ]
+  },
+  {
+    "id": "r-017",
+    "title": "Energy balls dattes",
+    "category": "encas",
+    "difficulty": "facile",
+    "durationMin": 15,
+    "servings": 4,
+    "image": "energy-balls.jpg",
+    "ingredients": [
+      { "name": "Dattes", "quantity": 150, "unit": "g" },
+      { "name": "Flocons d'avoine", "quantity": 80, "unit": "g" },
+      { "name": "Cacao", "quantity": 1, "unit": "c. à soupe" },
+      { "name": "Beurre de cacahuète", "quantity": 2, "unit": "c. à soupe" }
+    ],
+    "steps": [
+      "Mixer les dattes avec l'avoine, le cacao et le beurre de cacahuète.",
+      "Former des boules avec les mains humides.",
+      "Réserver au frais 30 minutes."
+    ]
+  },
+  {
+    "id": "r-018",
+    "title": "Pop-corn maison",
+    "category": "encas",
+    "difficulty": "facile",
+    "durationMin": 10,
+    "servings": 2,
+    "image": "pop-corn.jpg",
+    "ingredients": [
+      { "name": "Maïs à éclater", "quantity": 60, "unit": "g" },
+      { "name": "Huile", "quantity": 1, "unit": "c. à soupe" },
+      { "name": "Sel", "quantity": 1, "unit": "pincée" }
+    ],
+    "steps": [
+      "Chauffer l'huile dans une casserole couverte.",
+      "Ajouter le maïs et couvrir.",
+      "Secouer jusqu'à ce que les éclatements ralentissent.",
+      "Saler et servir."
+    ]
+  },
+  {
+    "id": "r-019",
+    "title": "Porridge banane",
+    "category": "petit-dejeuner",
+    "difficulty": "facile",
+    "durationMin": 10,
+    "servings": 1,
+    "image": "porridge.jpg",
+    "ingredients": [
+      { "name": "Flocons d'avoine", "quantity": 50, "unit": "g" },
+      { "name": "Lait", "quantity": 200, "unit": "ml" },
+      { "name": "Banane", "quantity": 1, "unit": "pièce" }
+    ],
+    "steps": [
+      "Chauffer le lait avec les flocons 5 minutes.",
+      "Écraser la moitié de la banane dans le porridge.",
+      "Couper le reste en rondelles pour décorer."
+    ]
+  },
+  {
+    "id": "r-020",
+    "title": "Œufs brouillés",
+    "category": "petit-dejeuner",
+    "difficulty": "facile",
+    "durationMin": 10,
+    "servings": 1,
+    "image": "oeufs-brouilles.jpg",
+    "ingredients": [
+      { "name": "Œufs", "quantity": 2, "unit": "pièce" },
+      { "name": "Beurre", "quantity": 10, "unit": "g" },
+      { "name": "Pain", "quantity": 1, "unit": "tranche" },
+      { "name": "Ciboulette", "quantity": 1, "unit": "c. à café" }
+    ],
+    "steps": [
+      "Battre les œufs.",
+      "Les cuire à feu doux dans le beurre en remuant.",
+      "Retirer du feu pendant qu'ils sont encore crémeux.",
+      "Servir sur le pain avec la ciboulette."
+    ]
+  },
+  {
+    "id": "r-021",
+    "title": "Overnight oats",
+    "category": "petit-dejeuner",
+    "difficulty": "facile",
+    "durationMin": 10,
+    "servings": 1,
+    "image": "overnight-oats.jpg",
+    "ingredients": [
+      { "name": "Flocons d'avoine", "quantity": 50, "unit": "g" },
+      { "name": "Lait", "quantity": 150, "unit": "ml" },
+      { "name": "Yaourt", "quantity": 50, "unit": "g" },
+      { "name": "Fruit", "quantity": 1, "unit": "pièce" }
+    ],
+    "steps": [
+      "Mélanger l'avoine, le lait et le yaourt dans un bocal.",
+      "Réserver au frais toute la nuit.",
+      "Ajouter le fruit coupé le matin."
+    ]
+  },
+  {
+    "id": "r-022",
+    "title": "Crêpes express",
+    "category": "petit-dejeuner",
+    "difficulty": "moyen",
+    "durationMin": 20,
+    "servings": 2,
+    "image": "crepes.jpg",
+    "ingredients": [
+      { "name": "Farine", "quantity": 125, "unit": "g" },
+      { "name": "Œuf", "quantity": 1, "unit": "pièce" },
+      { "name": "Lait", "quantity": 250, "unit": "ml" },
+      { "name": "Beurre", "quantity": 15, "unit": "g" },
+      { "name": "Sucre", "quantity": 1, "unit": "c. à soupe" }
+    ],
+    "steps": [
+      "Mélanger la farine, l'œuf et le sucre.",
+      "Verser le lait progressivement pour éviter les grumeaux.",
+      "Laisser reposer 10 minutes si possible.",
+      "Cuire des crêpes fines dans une poêle beurrée."
+    ]
+  }
+]
