@@ -57,11 +57,3 @@ QR codes de test : dossier `docs/qr/`.
 ## Limites de l'authentification locale
 
 Le mot de passe est haché (PBKDF2 et sel aléatoire), jamais stocké en clair. Sans serveur, cela ne protège pas contre une personne qui contrôle le téléphone.
-
-## Captures d'écran
-
-À ajouter.
-
-## Répartition des tâches
-
-À compléter par le binôme.
